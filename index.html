@@ -6,131 +6,110 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#081629">
 <title>TAWSSILA | By SZ11</title>
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
- font-family:Arial,sans-serif;
- background:#081629;color:white;
-}
-header{
- height:85px;padding:0 7%;
- display:flex;align-items:center;
- justify-content:space-between;
- border-bottom:1px solid #ffffff15;
-}
-.logo{font-size:25px;font-weight:900;color:#ff8b35}
-.logo small{display:block;font-size:10px;letter-spacing:3px;color:#fff}
-nav a{color:#d5deea;text-decoration:none;margin:0 12px;font-size:14px}
-.hero{
- min-height:620px;padding:90px 8%;
- display:flex;align-items:center;
- background:
- linear-gradient(90deg,#081629 5%,#081629d9 48%,#08162955),
- url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85') center/cover;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#081629;color:white}
+header{padding:18px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+.logo{font-size:25px;font-weight:bold;color:#ff923c}
+.logo small{display:block;font-size:10px;color:white;letter-spacing:3px;margin-top:5px}
+nav a{color:#dce4ef;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{min-height:520px;padding:75px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#081629 5%,#081629d9 60%,#08162965),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85') center/cover}
 .content{max-width:650px}
-.label{color:#ff963e;font-weight:bold;margin-bottom:25px}
-h1{font-size:58px;line-height:1.4;margin-bottom:20px}
+.tag{color:#ff923c;font-weight:bold;margin-bottom:20px}
+h1{font-size:55px;line-height:1.4;margin-bottom:20px}
 h1 span{color:#ff923c}
-.description{color:#c4cedb;font-size:17px;line-height:2}
-.actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
-.btn{
- padding:16px 26px;border-radius:10px;
- text-decoration:none;font-weight:bold;
-}
-.orange{background:#ff8b35;color:#091629}
-.outline{border:1px solid #ffffff65;color:white}
-.features{padding:75px 8%;text-align:center}
-.features h2{font-size:32px}
-.subtitle{color:#9baabd;margin-top:12px}
-.cards{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:20px;margin-top:40px;
-}
-.card{
- background:#10243c;border:1px solid #ffffff15;
- border-radius:17px;padding:30px 20px;
-}
-.icon{font-size:35px;margin-bottom:17px}
-.card h3{margin-bottom:12px}
-.card p{font-size:14px;color:#aebed0;line-height:1.9}
-.about{padding:55px 8%;text-align:center;background:#0d1e32}
-footer{
- padding:35px 15px;text-align:center;
- color:#94a4b8;background:#050e1a;
- line-height:2;
-}
-footer strong{color:#ff963e}
+.description{color:#c4cedb;line-height:2;font-size:17px}
+.btn{display:inline-block;padding:15px 25px;border-radius:10px;background:#ff923c;color:#081629;text-decoration:none;font-weight:bold;margin-top:25px;border:0;cursor:pointer}
+section{padding:65px 7%}
+.section-title{text-align:center;font-size:30px;margin-bottom:12px}
+.sub{text-align:center;color:#aab8ca;margin-bottom:35px}
+.booking{background:#0d2036}
+.booking-box{max-width:650px;margin:auto;background:#142a43;border:1px solid #ffffff20;border-radius:18px;padding:28px}
+label{display:block;margin:17px 0 9px;color:#e3eaf3;font-size:14px}
+input{width:100%;padding:15px;background:#081629;border:1px solid #344b66;border-radius:9px;color:white;font-size:16px;outline:none}
+input:focus{border-color:#ff923c}
+.submit{width:100%;padding:16px;background:#ff923c;color:#081629;border:0;border-radius:9px;font-weight:bold;font-size:16px;margin-top:25px;cursor:pointer}
+.notice{font-size:12px;color:#aab8ca;margin-top:15px;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:#10243c;border:1px solid #ffffff15;padding:27px 18px;border-radius:15px;text-align:center}
+.icon{font-size:35px;margin-bottom:15px}
+.card p{color:#aab8ca;font-size:14px;line-height:1.9;margin-top:10px}
+#requests{margin-top:25px}
+.request{background:#10243c;padding:17px;border-radius:12px;margin-top:12px;border:1px solid #ffffff20}
+.request p{color:#c4cedb;line-height:2;font-size:14px}
+footer{text-align:center;background:#050e1a;padding:35px 15px;color:#9baabd;line-height:2}
+footer strong{color:#ff923c}
 @media(max-width:700px){
- nav{display:none}
- h1{font-size:40px}
- .hero{min-height:550px;padding:65px 7%}
+ nav{display:none}h1{font-size:39px}
+ .hero{min-height:480px;padding:60px 7%}
  .cards{grid-template-columns:1fr}
- header{padding:0 6%}
+ header{padding:17px 6%}
+ .booking-box{padding:20px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
- <div class="logo">
-  توصيلة
-  <small>TAWSSILA · BY SZ11</small>
- </div>
+ <div class="logo">توصيلة<small>TAWSSILA · BY SZ11</small></div>
  <nav>
   <a href="#">الرئيسية</a>
+  <a href="#booking">اطلب رحلة</a>
   <a href="#features">مميزاتنا</a>
-  <a href="#about">من نحن</a>
  </nav>
 </header>
 
 <main>
 <div class="hero">
  <div class="content">
-  <div class="label">● منصة التنقل الذكية بمدينة جرسيف</div>
+  <div class="tag">● منصة التنقل الذكية بمدينة جرسيف</div>
   <h1>جرسيف أقرب...<br><span>مع توصيلة.</span></h1>
-  <p class="description">
-   اكتشف تجربة جديدة للتنقل داخل جرسيف.
-   اربط رحلتك بالسائقين بسهولة، واستمتع بتجربة
-   بسيطة وعصرية صُممت لأجل مدينتنا.
-  </p>
-  <div class="actions">
-   <a class="btn orange" href="#features">اكتشف المنصة ←</a>
-   <a class="btn outline" href="#about">تعرف علينا</a>
-  </div>
+  <p class="description">رحلتك القادمة تبدأ هنا. اكتشف تجربة جديدة للتنقل داخل جرسيف، وابحث عن رحلة تناسبك بكل سهولة.</p>
+  <a href="#booking" class="btn">اطلب رحلتك الآن ←</a>
  </div>
 </div>
 
-<section class="features" id="features">
- <h2>التنقل بطريقة أذكى</h2>
- <p class="subtitle">كل ما تحتاجه رحلتك في مكان واحد</p>
+<section class="booking" id="booking">
+ <h2 class="section-title">أين تريد الذهاب؟</h2>
+ <p class="sub">أدخل تفاصيل رحلتك لبدء طلبك</p>
 
- <div class="cards">
-  <div class="card">
-   <div class="icon">📍</div>
-   <h3>حدد وجهتك</h3>
-   <p>اختر نقطة الانطلاق والمكان الذي تريد الوصول إليه.</p>
-  </div>
+ <div class="booking-box">
+  <form id="rideForm">
+   <label>اسمك</label>
+   <input id="name" type="text" placeholder="أدخل اسمك" required>
 
-  <div class="card">
-   <div class="icon">🚘</div>
-   <h3>تواصل مع السائق</h3>
-   <p>اعثر على سائق مناسب لرحلتك داخل جرسيف.</p>
-  </div>
+   <label>رقم هاتفك</label>
+   <input id="phone" type="tel" placeholder="06XXXXXXXX" required>
 
-  <div class="card">
-   <div class="icon">💬</div>
-   <h3>مراسلة مباشرة</h3>
-   <p>تواصل مع السائق داخل منصة توصيلة.</p>
-  </div>
+   <label>نقطة الانطلاق</label>
+   <input id="start" type="text" placeholder="مثلاً: وسط جرسيف" required>
+
+   <label>الوجهة</label>
+   <input id="destination" type="text" placeholder="إلى أين تريد الذهاب؟" required>
+
+   <label>الثمن المقترح (درهم)</label>
+   <input id="price" type="number" min="1" placeholder="مثلاً: 20" required>
+
+   <button class="submit" type="submit">إرسال طلب الرحلة</button>
+   <p class="notice">هذه نسخة تجريبية: يتم حفظ الطلب على هذا الجهاز فقط، ولا يتم إرساله إلى السائقين بعد.</p>
+  </form>
  </div>
 </section>
 
-<section class="about" id="about">
- <h2>صُنعت من أجل جرسيف</h2>
- <p class="subtitle">توصيلة، مشروع تقني من SZ11 لتطوير تجربة التنقل.</p>
+<section id="features">
+ <h2 class="section-title">لماذا توصيلة؟</h2>
+ <p class="sub">تجربة تنقل عصرية من أجل مدينتنا</p>
+ <div class="cards">
+  <div class="card"><div class="icon">📍</div><h3>حدد وجهتك</h3><p>اختر نقطة الانطلاق والمكان الذي تريد الوصول إليه.</p></div>
+  <div class="card"><div class="icon">🚘</div><h3>رحلتك بسهولة</h3><p>منصة تربط الركاب بالسائقين في جرسيف.</p></div>
+  <div class="card"><div class="icon">💬</div><h3>محادثة داخلية</h3><p>نخطط لإضافة مراسلة خاصة بين الراكب والسائق.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2 class="section-title">طلباتي التجريبية</h2>
+ <p class="sub">الطلبات المحفوظة على هذا الجهاز</p>
+ <div id="requests"></div>
 </section>
 </main>
 
@@ -140,5 +119,59 @@ footer strong{color:#ff963e}
  <p>© 2026 TAWSSILA — A Project by <strong>SZ11</strong></p>
 </footer>
 
+<script>
+const form=document.getElementById('rideForm');
+const list=document.getElementById('requests');
+
+function getRequests(){
+ try{return JSON.parse(localStorage.getItem('tawssila_requests')||'[]')}
+ catch(e){return []}
+}
+
+function showRequests(){
+ const data=getRequests();
+ list.innerHTML='';
+ if(!data.length){
+  list.innerHTML='<p style="text-align:center;color:#9baabd">لا توجد طلبات تجريبية حتى الآن.</p>';
+  return;
+ }
+ data.slice().reverse().forEach(r=>{
+  const div=document.createElement('div');
+  div.className='request';
+  const p=document.createElement('p');
+  p.textContent='الراكب: '+r.name+' | الانطلاق: '+r.start+' | الوجهة: '+r.destination+' | الثمن: '+r.price+' درهم';
+  div.appendChild(p);
+  list.appendChild(div);
+ });
+}
+
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ const request={
+  name:document.getElementById('name').value.trim(),
+  phone:document.getElementById('phone').value.trim(),
+  start:document.getElementById('start').value.trim(),
+  destination:document.getElementById('destination').value.trim(),
+  price:Number(document.getElementById('price').value)
+ };
+ if(!request.name||!request.phone||!request.start||!request.destination||request.price<=0){
+  alert('يرجى إدخال جميع المعلومات بشكل صحيح.');
+  return;
+ }
+ const data=getRequests();
+ data.push(request);
+ try{
+  localStorage.setItem('tawssila_requests',JSON.stringify(data));
+  alert('تم حفظ طلبك التجريبي بنجاح!');
+  form.reset();
+  showRequests();
+ }catch(err){
+  alert('تعذر حفظ الطلب على هذا الجهاز.');
+ }
+});
+
+showRequests();
+</script>
 </body>
 </html>
+
