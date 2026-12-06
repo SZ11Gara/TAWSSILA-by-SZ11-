@@ -1,119 +1,730 @@
 
-
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#081629">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080F1E">
 <title>TAWSSILA | By SZ11</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root{
+ --bg:#080f1e;
+ --surface:#101b2d;
+ --surface2:#17253a;
+ --orange:#ff963d;
+ --orange2:#ffb36b;
+ --text:#f8fafc;
+ --muted:#92a3ba;
+ --border:rgba(255,255,255,.08);
+ --green:#40dba5;
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#081629;color:white}
-header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff15}
-.logo{font-size:25px;font-weight:bold;color:#ff923c}
-.logo small{display:block;font-size:10px;color:white;letter-spacing:3px;margin-top:4px}
-button,a{cursor:pointer}
-button{font-family:inherit}
-nav a{color:#ddd;text-decoration:none;margin:0 10px}
-.hero{padding:75px 8%;min-height:450px;display:flex;align-items:center;background:linear-gradient(90deg,#081629 10%,#081629d9 65%,#08162970),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=85') center/cover}
-.hero-content{max-width:650px}
-.tag{color:#ff923c;margin-bottom:20px;font-weight:bold}
-h1{font-size:52px;line-height:1.4;margin-bottom:20px}
-h1 span{color:#ff923c}
-.hero p{line-height:2;color:#c4cedb}
-section{padding:55px 7%}
-.section-title{text-align:center;font-size:30px;margin-bottom:12px}
-.sub{text-align:center;color:#aab8ca;margin-bottom:30px}
-.panel{max-width:650px;margin:auto;background:#12263e;border:1px solid #ffffff15;padding:25px;border-radius:16px}
-label{display:block;margin:15px 0 8px;font-size:14px;color:#dce4ef}
-input,select{width:100%;padding:14px;background:#081629;color:white;border:1px solid #354a63;border-radius:9px;font-size:16px}
-.btn{border:0;background:#ff923c;color:#081629;font-weight:bold;padding:15px;border-radius:9px;width:100%;margin-top:20px;font-size:16px}
-.secondary{background:#243a54;color:white}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:'Cairo',Arial,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ min-height:100vh;
+ padding-bottom:85px;
+}
+
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{text-decoration:none;color:inherit}
 .hidden{display:none!important}
-.notice{font-size:13px;color:#aab8ca;line-height:1.8;margin-top:15px}
-.ride{background:#081629;border:1px solid #344b66;border-radius:12px;padding:18px;margin:12px 0}
-.ride p{color:#c4cedb;line-height:2}
-.ride strong{color:#ff923c}
-.status{display:inline-block;background:#243a54;padding:6px 10px;border-radius:20px;font-size:12px;margin-top:10px}
-footer{text-align:center;background:#050e1a;padding:30px;color:#9baabd;line-height:2}
-footer strong{color:#ff923c}
-@media(max-width:650px){nav{display:none}h1{font-size:38px}.hero{padding:60px 7%}}
+
+/* HEADER */
+
+header{
+ height:75px;
+ padding:0 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid var(--border);
+ background:rgba(8,15,30,.94);
+ position:sticky;
+ top:0;
+ z-index:20;
+ backdrop-filter:blur(15px);
+}
+
+.logo{
+ font-size:25px;
+ font-weight:900;
+ color:var(--orange);
+ line-height:1.2;
+}
+
+.logo small{
+ display:block;
+ font-size:9px;
+ letter-spacing:3px;
+ color:#fff;
+ margin-top:5px;
+}
+
+.header-actions{
+ display:flex;
+ align-items:center;
+ gap:12px;
+}
+
+.header-btn{
+ background:var(--surface2);
+ color:white;
+ border:1px solid var(--border);
+ padding:9px 17px;
+ border-radius:12px;
+ font-size:13px;
+}
+
+/* HERO */
+
+.hero{
+ position:relative;
+ min-height:500px;
+ padding:70px 7%;
+ display:flex;
+ align-items:center;
+ overflow:hidden;
+ background:
+ linear-gradient(90deg,rgba(8,15,30,.97),rgba(8,15,30,.72)),
+ url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85')
+ center/cover;
+}
+
+.hero:after{
+ content:"";
+ position:absolute;
+ width:400px;
+ height:400px;
+ background:var(--orange);
+ opacity:.08;
+ filter:blur(100px);
+ border-radius:50%;
+ left:-100px;
+ bottom:-150px;
+}
+
+.hero-content{
+ max-width:650px;
+ position:relative;
+ z-index:2;
+}
+
+.tag{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ background:#ff963d15;
+ color:var(--orange);
+ border:1px solid #ff963d30;
+ padding:9px 15px;
+ border-radius:30px;
+ font-size:13px;
+ font-weight:700;
+ margin-bottom:25px;
+}
+
+h1{
+ font-size:clamp(36px,6vw,65px);
+ font-weight:900;
+ line-height:1.5;
+ margin-bottom:15px;
+}
+
+h1 span{color:var(--orange)}
+
+.hero p{
+ color:#c0cede;
+ line-height:2.1;
+ font-size:16px;
+ max-width:500px;
+}
+
+.hero-buttons{
+ display:flex;
+ gap:12px;
+ margin-top:30px;
+ flex-wrap:wrap;
+}
+
+.btn{
+ border:0;
+ background:linear-gradient(135deg,var(--orange),var(--orange2));
+ color:#111827;
+ font-weight:900;
+ padding:15px 22px;
+ border-radius:14px;
+ width:100%;
+ margin-top:18px;
+ transition:.2s;
+ box-shadow:0 7px 25px #ff963d20;
+}
+
+.btn:hover{transform:translateY(-2px)}
+
+.btn:disabled{
+ opacity:.6;
+ cursor:not-allowed;
+ transform:none;
+}
+
+.btn-outline{
+ background:#ffffff08;
+ border:1px solid var(--border);
+ color:white;
+ box-shadow:none;
+}
+
+/* APP LAYOUT */
+
+section{padding:45px 6%}
+
+.section-title{
+ font-size:25px;
+ font-weight:900;
+ margin-bottom:8px;
+}
+
+.sub{
+ color:var(--muted);
+ font-size:13px;
+ margin-bottom:25px;
+ line-height:2;
+}
+
+.app-section{
+ max-width:850px;
+ margin:auto;
+}
+
+.panel{
+ background:linear-gradient(145deg,#111e31,#0d1728);
+ border:1px solid var(--border);
+ border-radius:24px;
+ padding:25px;
+ box-shadow:0 15px 45px #00000012;
+}
+
+.panel-head{
+ display:flex;
+ align-items:center;
+ gap:13px;
+ margin-bottom:20px;
+}
+
+.panel-icon{
+ width:45px;
+ height:45px;
+ display:grid;
+ place-items:center;
+ border-radius:15px;
+ background:#ff963d18;
+ color:var(--orange);
+ font-size:23px;
+}
+
+.panel-head h3{font-size:18px;font-weight:900}
+.panel-head p{font-size:12px;color:var(--muted);margin-top:3px}
+
+/* INPUTS */
+
+label{
+ display:block;
+ margin:18px 0 8px;
+ font-size:13px;
+ color:#cbd5e1;
+ font-weight:700;
+}
+
+input,select{
+ width:100%;
+ background:#080f1e;
+ color:white;
+ border:1px solid #26364d;
+ border-radius:13px;
+ padding:14px;
+ outline:none;
+ font-size:14px;
+ transition:.2s;
+}
+
+input:focus,select:focus{
+ border-color:var(--orange);
+ box-shadow:0 0 0 3px #ff963d12;
+}
+
+input::placeholder{color:#64748b}
+
+.notice{
+ font-size:12px;
+ color:var(--muted);
+ line-height:2;
+ margin-top:15px;
+}
+
+.message-box{
+ background:#ff963d0c;
+ border:1px solid #ff963d20;
+ color:var(--orange2);
+ border-radius:12px;
+ padding:12px;
+ font-size:13px;
+ margin-top:12px;
+}
+
+/* ACCOUNT */
+
+.account-card{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:15px;
+ flex-wrap:wrap;
+}
+
+.user-details{
+ display:flex;
+ align-items:center;
+ gap:13px;
+}
+
+.avatar{
+ width:52px;
+ height:52px;
+ display:grid;
+ place-items:center;
+ background:linear-gradient(135deg,var(--orange),#ffbc7b);
+ color:#101827;
+ border-radius:17px;
+ font-size:23px;
+ font-weight:900;
+}
+
+.user-details h3{font-size:16px}
+.user-details p{font-size:12px;color:var(--muted);margin-top:4px}
+
+/* RIDE FORM */
+
+.location-field{
+ position:relative;
+}
+
+.location-field input{
+ padding-right:45px;
+}
+
+.location-dot{
+ position:absolute;
+ right:16px;
+ top:50%;
+ transform:translateY(-50%);
+ font-size:18px;
+}
+
+.location-dot.start{color:var(--green)}
+.location-dot.end{color:var(--orange)}
+
+.price-wrap{
+ position:relative;
+}
+
+.price-wrap input{padding-left:60px}
+
+.price-currency{
+ position:absolute;
+ left:15px;
+ top:50%;
+ transform:translateY(-50%);
+ color:var(--orange);
+ font-size:13px;
+ font-weight:900;
+}
+
+/* RIDE CARDS */
+
+.ride{
+ background:linear-gradient(145deg,#142238,#0e192b);
+ border:1px solid var(--border);
+ border-radius:20px;
+ padding:20px;
+ margin-bottom:14px;
+ animation:appear .3s ease;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(8px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.ride-top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+ flex-wrap:wrap;
+ margin-bottom:18px;
+}
+
+.ride-label{
+ color:var(--muted);
+ font-size:12px;
+}
+
+.ride-price{
+ color:var(--orange);
+ font-size:24px;
+ font-weight:900;
+}
+
+.ride-route{
+ display:grid;
+ grid-template-columns:25px 1fr;
+ gap:10px;
+ margin:15px 0;
+}
+
+.route-symbols{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:7px;
+}
+
+.route-symbols .point{
+ width:10px;
+ height:10px;
+ border-radius:50%;
+ background:var(--green);
+}
+
+.route-symbols .point.end{background:var(--orange)}
+
+.route-line{
+ height:28px;
+ border-right:1px dashed #64748b;
+}
+
+.route-info p{
+ color:var(--muted);
+ font-size:11px;
+ margin-bottom:3px;
+}
+
+.route-info strong{
+ display:block;
+ font-size:14px;
+ margin-bottom:13px;
+}
+
+.status{
+ display:inline-flex;
+ align-items:center;
+ gap:6px;
+ background:#40dba510;
+ color:var(--green);
+ border:1px solid #40dba520;
+ padding:6px 11px;
+ border-radius:30px;
+ font-size:11px;
+ font-weight:800;
+}
+
+.status.open{
+ background:#ff963d10;
+ color:var(--orange);
+ border-color:#ff963d25;
+}
+
+.empty-state{
+ text-align:center;
+ padding:35px 15px;
+ border:1px dashed #26364d;
+ border-radius:18px;
+ color:var(--muted);
+ font-size:14px;
+ line-height:2;
+}
+
+.empty-icon{
+ font-size:35px;
+ margin-bottom:10px;
+}
+
+/* BOTTOM NAV */
+
+.bottom-nav{
+ position:fixed;
+ bottom:0;
+ right:0;
+ left:0;
+ z-index:30;
+ height:75px;
+ background:rgba(9,16,29,.97);
+ border-top:1px solid var(--border);
+ display:flex;
+ justify-content:space-around;
+ align-items:center;
+ backdrop-filter:blur(20px);
+}
+
+.nav-item{
+ flex:1;
+ text-align:center;
+ color:#718198;
+ font-size:10px;
+ font-weight:700;
+ padding:8px 2px;
+}
+
+.nav-item .nav-icon{
+ display:block;
+ font-size:22px;
+ margin-bottom:4px;
+}
+
+.nav-item.active{color:var(--orange)}
+
+.nav-item.active .nav-icon{
+ filter:drop-shadow(0 0 8px #ff963d50);
+}
+
+/* FOOTER */
+
+footer{
+ text-align:center;
+ padding:30px 15px;
+ background:#050a13;
+ color:var(--muted);
+ font-size:12px;
+ line-height:2.2;
+}
+
+footer strong{color:var(--orange)}
+
+/* MOBILE */
+
+@media(max-width:650px){
+ header{height:65px;padding:0 5%}
+ .logo{font-size:22px}
+ .header-btn{padding:8px 11px;font-size:11px}
+ .hero{min-height:410px;padding:55px 6%}
+ .hero p{font-size:14px}
+ section{padding:30px 5%}
+ .panel{padding:20px;border-radius:20px}
+ .section-title{font-size:22px}
+ .bottom-nav{height:72px}
+ body{padding-bottom:75px}
+ .ride{padding:17px}
+ .account-card{align-items:flex-start}
+}
+
+@media(min-width:900px){
+ .bottom-nav{display:none}
+ body{padding-bottom:0}
+}
 </style>
 </head>
 
 <body>
+
 <header>
- <div class="logo">توصيلة<small>TAWSSILA · BY SZ11</small></div>
- <nav><a href="#">الرئيسية</a><a href="#account">الحساب</a><a href="#rides">الرحلات</a></nav>
+ <a href="#" class="logo">
+  توصيلة
+  <small>TAWSSILA · BY SZ11</small>
+ </a>
+
+ <div class="header-actions">
+  <button class="header-btn" onclick="goTo('account')">حسابي ◉</button>
+ </div>
 </header>
 
-<div class="hero">
+<!-- HOME -->
+
+<div class="hero" id="home">
  <div class="hero-content">
-  <div class="tag">● منصة التنقل الذكية بمدينة جرسيف</div>
-  <h1>جرسيف أقرب...<br><span>مع توصيلة.</span></h1>
-  <p>منصة عصرية تربط الركاب بالسائقين، لتجربة تنقل سهلة داخل مدينتنا.</p>
-  <a href="#account"><button class="btn" style="width:auto">ابدأ الآن ←</button></a>
+
+  <div class="tag">● منصة التنقل الذكية · جرسيف</div>
+
+  <h1>
+   جرسيف أقرب...<br>
+   <span>مع توصيلة.</span>
+  </h1>
+
+  <p>
+   رحلتك تبدأ من هنا. اكتشف تجربة تنقل جديدة
+   تجمع بين السهولة والراحة داخل مدينة جرسيف.
+  </p>
+
+  <div class="hero-buttons">
+   <button class="btn" style="width:auto" onclick="goTo('booking')">
+    🚕 اطلب توصيلة
+   </button>
+
+   <button class="btn btn-outline" style="width:auto" onclick="goTo('account')">
+    حسابي ←
+   </button>
+  </div>
+
  </div>
 </div>
 
+<!-- ACCOUNT -->
+
 <section id="account">
- <h2 class="section-title">حسابك في توصيلة</h2>
- <p class="sub">أنشئ حساباً أو سجل الدخول</p>
+ <div class="app-section">
 
- <div class="panel" id="authPanel">
-  <label>نوع الحساب</label>
-  <select id="role">
-   <option value="rider">راكب</option>
-   <option value="driver">سائق</option>
-  </select>
+  <h2 class="section-title">حسابك الشخصي</h2>
+  <p class="sub">مرحبا بك في عالم توصيلة</p>
 
-  <label>البريد الإلكتروني</label>
-  <input id="email" type="email" placeholder="example@email.com">
+  <div class="panel" id="authPanel">
 
-  <label>كلمة المرور</label>
-  <input id="password" type="password" placeholder="8 أحرف على الأقل">
+   <div class="panel-head">
+    <div class="panel-icon">👤</div>
+    <div>
+     <h3>تسجيل الدخول</h3>
+     <p>أنشئ حسابك أو سجل الدخول للمتابعة</p>
+    </div>
+   </div>
 
-  <button class="btn" id="register">إنشاء حساب</button>
-  <button class="btn secondary" id="login">تسجيل الدخول</button>
-  <p class="notice" id="authMessage"></p>
- </div>
+   <label>نوع الحساب</label>
+   <select id="role">
+    <option value="rider">راكب</option>
+    <option value="driver">سائق</option>
+   </select>
 
- <div class="panel hidden" id="userPanel">
-  <p id="userInfo"></p>
-  <button class="btn secondary" id="logout">تسجيل الخروج</button>
+   <label>البريد الإلكتروني</label>
+   <input id="email" type="email" placeholder="example@email.com">
+
+   <label>كلمة المرور</label>
+   <input id="password" type="password" placeholder="8 أحرف على الأقل">
+
+   <button class="btn" id="register">إنشاء حساب جديد</button>
+   <button class="btn btn-outline" id="login">تسجيل الدخول</button>
+
+   <p class="notice" id="authMessage"></p>
+
+  </div>
+
+  <div class="panel hidden" id="userPanel">
+
+   <div class="account-card">
+    <div class="user-details">
+     <div class="avatar">SZ</div>
+     <div>
+      <h3 id="userInfo">مرحبا بك</h3>
+      <p>حسابك في TAWSSILA</p>
+     </div>
+    </div>
+
+    <button class="btn btn-outline" id="logout" style="width:auto;margin:0">
+     تسجيل الخروج
+    </button>
+   </div>
+
+  </div>
+
  </div>
 </section>
+
+<!-- BOOKING -->
 
 <section id="booking" class="hidden">
- <h2 class="section-title">اطلب رحلتك</h2>
- <p class="sub">حدد الانطلاق والوجهة والثمن المقترح</p>
+ <div class="app-section">
 
- <div class="panel">
-  <form id="rideForm">
-   <label>نقطة الانطلاق</label>
-   <input id="start" required placeholder="مثلاً: وسط جرسيف">
+  <h2 class="section-title">اطلب رحلتك 🚕</h2>
+  <p class="sub">فين غادي؟ حدد وجهتك وطلب توصيلة</p>
 
-   <label>الوجهة</label>
-   <input id="destination" required placeholder="إلى أين تريد الذهاب؟">
+  <div class="panel">
 
-   <label>الثمن المقترح (درهم)</label>
-   <input id="price" type="number" min="1" required placeholder="مثلاً: 20">
+   <div class="panel-head">
+    <div class="panel-icon">📍</div>
+    <div>
+     <h3>تفاصيل الرحلة</h3>
+     <p>حدد نقطة الانطلاق والوجهة</p>
+    </div>
+   </div>
 
-   <button class="btn" type="submit">إرسال طلب الرحلة</button>
-   <p class="notice">أرسل طلبك وانتظر قبول سائق. الثمن المقترح قابل للاتفاق بين الطرفين.</p>
-  </form>
-  <p id="bookingMessage" class="notice"></p>
+   <form id="rideForm">
+
+    <label>نقطة الانطلاق</label>
+    <div class="location-field">
+     <span class="location-dot start">●</span>
+     <input id="start" required placeholder="من أين ستنطلق؟">
+    </div>
+
+    <label>الوجهة</label>
+    <div class="location-field">
+     <span class="location-dot end">●</span>
+     <input id="destination" required placeholder="إلى أين تريد الذهاب؟">
+    </div>
+
+    <label>الثمن المقترح</label>
+    <div class="price-wrap">
+     <span class="price-currency">درهم</span>
+     <input id="price" type="number" min="1" required placeholder="مثلاً 20">
+    </div>
+
+    <button class="btn" type="submit">🚕 إرسال طلب الرحلة</button>
+
+    <p class="notice">
+     الثمن المقترح قابل للاتفاق بين الراكب والسائق.
+    </p>
+
+   </form>
+
+   <p id="bookingMessage" class="message-box hidden"></p>
+
+  </div>
  </div>
 </section>
 
+<!-- RIDES -->
+
 <section id="rides" class="hidden">
- <h2 class="section-title" id="ridesTitle">الرحلات</h2>
- <p class="sub" id="ridesSub">الطلبات المتاحة</p>
- <div id="rideList"></div>
+ <div class="app-section">
+
+  <h2 class="section-title" id="ridesTitle">رحلاتي</h2>
+  <p class="sub" id="ridesSub">تتبع طلباتك بسهولة</p>
+
+  <div id="rideList"></div>
+
+ </div>
 </section>
+
+<!-- BOTTOM NAV -->
+
+<nav class="bottom-nav">
+
+ <a href="#home" class="nav-item active" onclick="setActive(this)">
+  <span class="nav-icon">⌂</span>
+  الرئيسية
+ </a>
+
+ <a href="#booking" class="nav-item" onclick="goTo('booking');setActive(this)">
+  <span class="nav-icon">🚕</span>
+  طلب رحلة
+ </a>
+
+ <a href="#rides" class="nav-item" onclick="goTo('rides');setActive(this)">
+  <span class="nav-icon">▤</span>
+  رحلاتي
+ </a>
+
+ <a href="#account" class="nav-item" onclick="goTo('account');setActive(this)">
+  <span class="nav-icon">◉</span>
+  حسابي
+ </a>
+
+</nav>
 
 <footer>
  <div class="logo">توصيلة | TAWSSILA</div>
@@ -121,7 +732,24 @@ footer strong{color:#ff923c}
  <p>© 2026 TAWSSILA — A Project by <strong>SZ11</strong></p>
 </footer>
 
+<script>
+function goTo(id){
+ const el=document.getElementById(id);
+ if(el && !el.classList.contains('hidden')){
+  el.scrollIntoView({behavior:'smooth'});
+ }
+}
+
+function setActive(el){
+ document.querySelectorAll('.nav-item').forEach(item=>{
+  item.classList.remove('active');
+ });
+ el.classList.add('active');
+}
+</script>
+
 <script type="module">
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
 
 import {
@@ -146,9 +774,8 @@ import {
  serverTimestamp
 } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
-// Firebase configuration
 const firebaseConfig = {
- apiKey: "AIzaSyCBCOuqsnj-gVUaoSTzzS8EUsbzRkeN1uc",
+ apiKey: "AIzaSyCBCOuqsn-gVUaoSTzzS8EUsbzRkeN1uc",
  authDomain: "tawssila-sz11.firebaseapp.com",
  projectId: "tawssila-sz11",
  storageBucket: "tawssila-sz11.firebasestorage.app",
@@ -168,6 +795,11 @@ let unsubscribeRides=null;
 
 function message(text){
  $("authMessage").textContent=text;
+}
+
+function bookingMessage(text){
+ $("bookingMessage").textContent=text;
+ $("bookingMessage").classList.remove("hidden");
 }
 
 $("register").onclick=async()=>{
@@ -202,6 +834,7 @@ $("login").onclick=async()=>{
    $("email").value.trim(),
    $("password").value
   );
+
   message("تم تسجيل الدخول.");
  }catch(e){
   message("تعذر الدخول: "+e.message);
@@ -223,10 +856,12 @@ onAuthStateChanged(auth,async user=>{
 
  if(!user){
   currentRole=null;
+
   $("authPanel").classList.remove("hidden");
   $("userPanel").classList.add("hidden");
   $("booking").classList.add("hidden");
   $("rides").classList.add("hidden");
+
   return;
  }
 
@@ -242,22 +877,30 @@ onAuthStateChanged(auth,async user=>{
 
   $("authPanel").classList.add("hidden");
   $("userPanel").classList.remove("hidden");
-  $("userInfo").textContent="مرحباً! "+user.email+
-   " — "+(currentRole==="driver"?"حساب سائق":"حساب راكب");
+
+  $("userInfo").textContent=
+   user.email+" — "+
+   (currentRole==="driver"?"حساب سائق":"حساب راكب");
 
   $("rides").classList.remove("hidden");
 
   if(currentRole==="rider"){
    $("booking").classList.remove("hidden");
+
    $("ridesTitle").textContent="رحلاتي";
    $("ridesSub").textContent="طلباتك وحالتها";
+
    listenRiderRides();
+
   }else{
    $("booking").classList.add("hidden");
+
    $("ridesTitle").textContent="طلبات الركاب";
    $("ridesSub").textContent="الرحلات المتاحة للسائقين";
+
    listenDriverRides();
   }
+
  }catch(e){
   message("خطأ في قراءة الحساب: "+e.message);
  }
@@ -273,7 +916,7 @@ $("rideForm").onsubmit=async e=>{
  const price=Number($("price").value);
 
  if(!start||!destination||price<=0){
-  $("bookingMessage").textContent="تأكد من جميع المعلومات.";
+  bookingMessage("تأكد من جميع المعلومات.");
   return;
  }
 
@@ -290,9 +933,11 @@ $("rideForm").onsubmit=async e=>{
   });
 
   $("rideForm").reset();
-  $("bookingMessage").textContent="تم إرسال طلب الرحلة بنجاح!";
+
+  bookingMessage("تم إرسال طلب الرحلة بنجاح!");
+
  }catch(e){
-  $("bookingMessage").textContent="خطأ: "+e.message;
+  bookingMessage("خطأ: "+e.message);
  }
 };
 
@@ -323,49 +968,126 @@ function listenDriverRides(){
 }
 
 function renderRides(docs,isDriver){
+
  const list=$("rideList");
  list.innerHTML="";
 
  if(docs.length===0){
-  list.textContent="لا توجد رحلات حالياً.";
+
+  const empty=document.createElement("div");
+  empty.className="empty-state";
+
+  empty.innerHTML=
+   '<div class="empty-icon">🚕</div>'+
+   '<strong>لا توجد رحلات حالياً</strong>'+
+   '<p>عندما تتوفر رحلة جديدة ستظهر هنا.</p>';
+
+  list.appendChild(empty);
   return;
  }
 
  docs.forEach(item=>{
+
   const r=item.data();
+
   const div=document.createElement("div");
   div.className="ride";
 
-  const info=document.createElement("p");
-  info.textContent=
-   "الانطلاق: "+r.start+
-   " | الوجهة: "+r.destination+
-   " | الثمن: "+r.price+" درهم";
+  const top=document.createElement("div");
+  top.className="ride-top";
 
-  div.appendChild(info);
+  const label=document.createElement("span");
+  label.className="ride-label";
+  label.textContent="تفاصيل الرحلة";
+
+  const price=document.createElement("span");
+  price.className="ride-price";
+  price.textContent=r.price+" DH";
+
+  top.appendChild(label);
+  top.appendChild(price);
+
+  div.appendChild(top);
+
+  const route=document.createElement("div");
+  route.className="ride-route";
+
+  const symbols=document.createElement("div");
+  symbols.className="route-symbols";
+
+  const point1=document.createElement("span");
+  point1.className="point";
+
+  const line=document.createElement("span");
+  line.className="route-line";
+
+  const point2=document.createElement("span");
+  point2.className="point end";
+
+  symbols.appendChild(point1);
+  symbols.appendChild(line);
+  symbols.appendChild(point2);
+
+  const info=document.createElement("div");
+  info.className="route-info";
+
+  const startLabel=document.createElement("p");
+  startLabel.textContent="نقطة الانطلاق";
+
+  const startText=document.createElement("strong");
+  startText.textContent=r.start;
+
+  const endLabel=document.createElement("p");
+  endLabel.textContent="الوجهة";
+
+  const endText=document.createElement("strong");
+  endText.textContent=r.destination;
+
+  info.appendChild(startLabel);
+  info.appendChild(startText);
+  info.appendChild(endLabel);
+  info.appendChild(endText);
+
+  route.appendChild(symbols);
+  route.appendChild(info);
+
+  div.appendChild(route);
 
   const status=document.createElement("span");
   status.className="status";
-  status.textContent=
-   r.status==="open"?"في انتظار السائق":
-   r.status==="accepted"?"تم قبول الرحلة":"مكتملة";
+
+  if(r.status==="open"){
+   status.classList.add("open");
+   status.textContent="● في انتظار السائق";
+  }else if(r.status==="accepted"){
+   status.textContent="✓ تم قبول الرحلة";
+  }else{
+   status.textContent="✓ مكتملة";
+  }
+
   div.appendChild(status);
 
   if(isDriver&&r.status==="open"){
+
    const btn=document.createElement("button");
    btn.className="btn";
    btn.textContent="قبول الرحلة";
 
    btn.onclick=async()=>{
     btn.disabled=true;
+    btn.textContent="جارٍ القبول...";
+
     try{
      await updateDoc(doc(db,"rides",item.id),{
       status:"accepted",
       assignedDriver:currentUser.uid
      });
+
      btn.textContent="تم قبول الرحلة";
+
     }catch(e){
      btn.disabled=false;
+     btn.textContent="قبول الرحلة";
      alert("تعذر قبول الرحلة: "+e.message);
     }
    };
@@ -376,6 +1098,8 @@ function renderRides(docs,isDriver){
   list.appendChild(div);
  });
 }
+
 </script>
+
 </body>
 </html>
