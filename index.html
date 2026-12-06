@@ -1,117 +1,119 @@
 
+
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081629">
 <title>TAWSSILA | By SZ11</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#081629;color:white}
-header{padding:18px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff15}
 .logo{font-size:25px;font-weight:bold;color:#ff923c}
-.logo small{display:block;font-size:10px;color:white;letter-spacing:3px;margin-top:5px}
-nav a{color:#dce4ef;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{min-height:520px;padding:75px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#081629 5%,#081629d9 60%,#08162965),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85') center/cover}
-.content{max-width:650px}
-.tag{color:#ff923c;font-weight:bold;margin-bottom:20px}
-h1{font-size:55px;line-height:1.4;margin-bottom:20px}
+.logo small{display:block;font-size:10px;color:white;letter-spacing:3px;margin-top:4px}
+button,a{cursor:pointer}
+button{font-family:inherit}
+nav a{color:#ddd;text-decoration:none;margin:0 10px}
+.hero{padding:75px 8%;min-height:450px;display:flex;align-items:center;background:linear-gradient(90deg,#081629 10%,#081629d9 65%,#08162970),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero-content{max-width:650px}
+.tag{color:#ff923c;margin-bottom:20px;font-weight:bold}
+h1{font-size:52px;line-height:1.4;margin-bottom:20px}
 h1 span{color:#ff923c}
-.description{color:#c4cedb;line-height:2;font-size:17px}
-.btn{display:inline-block;padding:15px 25px;border-radius:10px;background:#ff923c;color:#081629;text-decoration:none;font-weight:bold;margin-top:25px;border:0;cursor:pointer}
-section{padding:65px 7%}
+.hero p{line-height:2;color:#c4cedb}
+section{padding:55px 7%}
 .section-title{text-align:center;font-size:30px;margin-bottom:12px}
-.sub{text-align:center;color:#aab8ca;margin-bottom:35px}
-.booking{background:#0d2036}
-.booking-box{max-width:650px;margin:auto;background:#142a43;border:1px solid #ffffff20;border-radius:18px;padding:28px}
-label{display:block;margin:17px 0 9px;color:#e3eaf3;font-size:14px}
-input{width:100%;padding:15px;background:#081629;border:1px solid #344b66;border-radius:9px;color:white;font-size:16px;outline:none}
-input:focus{border-color:#ff923c}
-.submit{width:100%;padding:16px;background:#ff923c;color:#081629;border:0;border-radius:9px;font-weight:bold;font-size:16px;margin-top:25px;cursor:pointer}
-.notice{font-size:12px;color:#aab8ca;margin-top:15px;line-height:1.8}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
-.card{background:#10243c;border:1px solid #ffffff15;padding:27px 18px;border-radius:15px;text-align:center}
-.icon{font-size:35px;margin-bottom:15px}
-.card p{color:#aab8ca;font-size:14px;line-height:1.9;margin-top:10px}
-#requests{margin-top:25px}
-.request{background:#10243c;padding:17px;border-radius:12px;margin-top:12px;border:1px solid #ffffff20}
-.request p{color:#c4cedb;line-height:2;font-size:14px}
-footer{text-align:center;background:#050e1a;padding:35px 15px;color:#9baabd;line-height:2}
+.sub{text-align:center;color:#aab8ca;margin-bottom:30px}
+.panel{max-width:650px;margin:auto;background:#12263e;border:1px solid #ffffff15;padding:25px;border-radius:16px}
+label{display:block;margin:15px 0 8px;font-size:14px;color:#dce4ef}
+input,select{width:100%;padding:14px;background:#081629;color:white;border:1px solid #354a63;border-radius:9px;font-size:16px}
+.btn{border:0;background:#ff923c;color:#081629;font-weight:bold;padding:15px;border-radius:9px;width:100%;margin-top:20px;font-size:16px}
+.secondary{background:#243a54;color:white}
+.hidden{display:none!important}
+.notice{font-size:13px;color:#aab8ca;line-height:1.8;margin-top:15px}
+.ride{background:#081629;border:1px solid #344b66;border-radius:12px;padding:18px;margin:12px 0}
+.ride p{color:#c4cedb;line-height:2}
+.ride strong{color:#ff923c}
+.status{display:inline-block;background:#243a54;padding:6px 10px;border-radius:20px;font-size:12px;margin-top:10px}
+footer{text-align:center;background:#050e1a;padding:30px;color:#9baabd;line-height:2}
 footer strong{color:#ff923c}
-@media(max-width:700px){
- nav{display:none}h1{font-size:39px}
- .hero{min-height:480px;padding:60px 7%}
- .cards{grid-template-columns:1fr}
- header{padding:17px 6%}
- .booking-box{padding:20px}
-}
+@media(max-width:650px){nav{display:none}h1{font-size:38px}.hero{padding:60px 7%}}
 </style>
 </head>
-<body>
 
+<body>
 <header>
  <div class="logo">توصيلة<small>TAWSSILA · BY SZ11</small></div>
- <nav>
-  <a href="#">الرئيسية</a>
-  <a href="#booking">اطلب رحلة</a>
-  <a href="#features">مميزاتنا</a>
- </nav>
+ <nav><a href="#">الرئيسية</a><a href="#account">الحساب</a><a href="#rides">الرحلات</a></nav>
 </header>
 
-<main>
 <div class="hero">
- <div class="content">
+ <div class="hero-content">
   <div class="tag">● منصة التنقل الذكية بمدينة جرسيف</div>
   <h1>جرسيف أقرب...<br><span>مع توصيلة.</span></h1>
-  <p class="description">رحلتك القادمة تبدأ هنا. اكتشف تجربة جديدة للتنقل داخل جرسيف، وابحث عن رحلة تناسبك بكل سهولة.</p>
-  <a href="#booking" class="btn">اطلب رحلتك الآن ←</a>
+  <p>منصة عصرية تربط الركاب بالسائقين، لتجربة تنقل سهلة داخل مدينتنا.</p>
+  <a href="#account"><button class="btn" style="width:auto">ابدأ الآن ←</button></a>
  </div>
 </div>
 
-<section class="booking" id="booking">
- <h2 class="section-title">أين تريد الذهاب؟</h2>
- <p class="sub">أدخل تفاصيل رحلتك لبدء طلبك</p>
+<section id="account">
+ <h2 class="section-title">حسابك في توصيلة</h2>
+ <p class="sub">أنشئ حساباً أو سجل الدخول</p>
 
- <div class="booking-box">
+ <div class="panel" id="authPanel">
+  <label>نوع الحساب</label>
+  <select id="role">
+   <option value="rider">راكب</option>
+   <option value="driver">سائق</option>
+  </select>
+
+  <label>البريد الإلكتروني</label>
+  <input id="email" type="email" placeholder="example@email.com">
+
+  <label>كلمة المرور</label>
+  <input id="password" type="password" placeholder="8 أحرف على الأقل">
+
+  <button class="btn" id="register">إنشاء حساب</button>
+  <button class="btn secondary" id="login">تسجيل الدخول</button>
+  <p class="notice" id="authMessage"></p>
+ </div>
+
+ <div class="panel hidden" id="userPanel">
+  <p id="userInfo"></p>
+  <button class="btn secondary" id="logout">تسجيل الخروج</button>
+ </div>
+</section>
+
+<section id="booking" class="hidden">
+ <h2 class="section-title">اطلب رحلتك</h2>
+ <p class="sub">حدد الانطلاق والوجهة والثمن المقترح</p>
+
+ <div class="panel">
   <form id="rideForm">
-   <label>اسمك</label>
-   <input id="name" type="text" placeholder="أدخل اسمك" required>
-
-   <label>رقم هاتفك</label>
-   <input id="phone" type="tel" placeholder="06XXXXXXXX" required>
-
    <label>نقطة الانطلاق</label>
-   <input id="start" type="text" placeholder="مثلاً: وسط جرسيف" required>
+   <input id="start" required placeholder="مثلاً: وسط جرسيف">
 
    <label>الوجهة</label>
-   <input id="destination" type="text" placeholder="إلى أين تريد الذهاب؟" required>
+   <input id="destination" required placeholder="إلى أين تريد الذهاب؟">
 
    <label>الثمن المقترح (درهم)</label>
-   <input id="price" type="number" min="1" placeholder="مثلاً: 20" required>
+   <input id="price" type="number" min="1" required placeholder="مثلاً: 20">
 
-   <button class="submit" type="submit">إرسال طلب الرحلة</button>
-   <p class="notice">هذه نسخة تجريبية: يتم حفظ الطلب على هذا الجهاز فقط، ولا يتم إرساله إلى السائقين بعد.</p>
+   <button class="btn" type="submit">إرسال طلب الرحلة</button>
+   <p class="notice">أرسل طلبك وانتظر قبول سائق. الثمن المقترح قابل للاتفاق بين الطرفين.</p>
   </form>
+  <p id="bookingMessage" class="notice"></p>
  </div>
 </section>
 
-<section id="features">
- <h2 class="section-title">لماذا توصيلة؟</h2>
- <p class="sub">تجربة تنقل عصرية من أجل مدينتنا</p>
- <div class="cards">
-  <div class="card"><div class="icon">📍</div><h3>حدد وجهتك</h3><p>اختر نقطة الانطلاق والمكان الذي تريد الوصول إليه.</p></div>
-  <div class="card"><div class="icon">🚘</div><h3>رحلتك بسهولة</h3><p>منصة تربط الركاب بالسائقين في جرسيف.</p></div>
-  <div class="card"><div class="icon">💬</div><h3>محادثة داخلية</h3><p>نخطط لإضافة مراسلة خاصة بين الراكب والسائق.</p></div>
- </div>
+<section id="rides" class="hidden">
+ <h2 class="section-title" id="ridesTitle">الرحلات</h2>
+ <p class="sub" id="ridesSub">الطلبات المتاحة</p>
+ <div id="rideList"></div>
 </section>
-
-<section>
- <h2 class="section-title">طلباتي التجريبية</h2>
- <p class="sub">الطلبات المحفوظة على هذا الجهاز</p>
- <div id="requests"></div>
-</section>
-</main>
 
 <footer>
  <div class="logo">توصيلة | TAWSSILA</div>
@@ -119,59 +121,261 @@ footer strong{color:#ff923c}
  <p>© 2026 TAWSSILA — A Project by <strong>SZ11</strong></p>
 </footer>
 
-<script>
-const form=document.getElementById('rideForm');
-const list=document.getElementById('requests');
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
 
-function getRequests(){
- try{return JSON.parse(localStorage.getItem('tawssila_requests')||'[]')}
- catch(e){return []}
+import {
+ getAuth,
+ createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,
+ signOut,
+ onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+
+import {
+ getFirestore,
+ doc,
+ setDoc,
+ getDoc,
+ collection,
+ addDoc,
+ query,
+ where,
+ onSnapshot,
+ updateDoc,
+ serverTimestamp
+} from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+// Firebase configuration
+const firebaseConfig = {
+ apiKey: "AIzaSyCBCOuqsnj-gVUaoSTzzS8EUsbzRkeN1uc",
+ authDomain: "tawssila-sz11.firebaseapp.com",
+ projectId: "tawssila-sz11",
+ storageBucket: "tawssila-sz11.firebasestorage.app",
+ messagingSenderId: "386618019321",
+ appId: "1:386618019321:web:8fd16e21c1c33c88b08128"
+};
+
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
+
+const $=id=>document.getElementById(id);
+
+let currentUser=null;
+let currentRole=null;
+let unsubscribeRides=null;
+
+function message(text){
+ $("authMessage").textContent=text;
 }
 
-function showRequests(){
- const data=getRequests();
- list.innerHTML='';
- if(!data.length){
-  list.innerHTML='<p style="text-align:center;color:#9baabd">لا توجد طلبات تجريبية حتى الآن.</p>';
-  return;
- }
- data.slice().reverse().forEach(r=>{
-  const div=document.createElement('div');
-  div.className='request';
-  const p=document.createElement('p');
-  p.textContent='الراكب: '+r.name+' | الانطلاق: '+r.start+' | الوجهة: '+r.destination+' | الثمن: '+r.price+' درهم';
-  div.appendChild(p);
-  list.appendChild(div);
- });
-}
+$("register").onclick=async()=>{
+ const email=$("email").value.trim();
+ const password=$("password").value;
+ const role=$("role").value;
 
-form.addEventListener('submit',function(e){
- e.preventDefault();
- const request={
-  name:document.getElementById('name').value.trim(),
-  phone:document.getElementById('phone').value.trim(),
-  start:document.getElementById('start').value.trim(),
-  destination:document.getElementById('destination').value.trim(),
-  price:Number(document.getElementById('price').value)
- };
- if(!request.name||!request.phone||!request.start||!request.destination||request.price<=0){
-  alert('يرجى إدخال جميع المعلومات بشكل صحيح.');
+ if(!email||password.length<8){
+  message("أدخل البريد الإلكتروني وكلمة مرور من 8 أحرف على الأقل.");
   return;
  }
- const data=getRequests();
- data.push(request);
+
  try{
-  localStorage.setItem('tawssila_requests',JSON.stringify(data));
-  alert('تم حفظ طلبك التجريبي بنجاح!');
-  form.reset();
-  showRequests();
- }catch(err){
-  alert('تعذر حفظ الطلب على هذا الجهاز.');
+  const result=await createUserWithEmailAndPassword(auth,email,password);
+
+  await setDoc(doc(db,"users",result.user.uid),{
+   email:email,
+   role:role,
+   createdAt:serverTimestamp()
+  });
+
+  message("تم إنشاء الحساب بنجاح!");
+ }catch(e){
+  message("خطأ: "+e.message);
+ }
+};
+
+$("login").onclick=async()=>{
+ try{
+  await signInWithEmailAndPassword(
+   auth,
+   $("email").value.trim(),
+   $("password").value
+  );
+  message("تم تسجيل الدخول.");
+ }catch(e){
+  message("تعذر الدخول: "+e.message);
+ }
+};
+
+$("logout").onclick=async()=>{
+ if(unsubscribeRides)unsubscribeRides();
+ await signOut(auth);
+};
+
+onAuthStateChanged(auth,async user=>{
+ currentUser=user;
+
+ if(unsubscribeRides){
+  unsubscribeRides();
+  unsubscribeRides=null;
+ }
+
+ if(!user){
+  currentRole=null;
+  $("authPanel").classList.remove("hidden");
+  $("userPanel").classList.add("hidden");
+  $("booking").classList.add("hidden");
+  $("rides").classList.add("hidden");
+  return;
+ }
+
+ try{
+  const userDoc=await getDoc(doc(db,"users",user.uid));
+
+  if(!userDoc.exists()){
+   message("لم يتم العثور على معلومات الحساب.");
+   return;
+  }
+
+  currentRole=userDoc.data().role;
+
+  $("authPanel").classList.add("hidden");
+  $("userPanel").classList.remove("hidden");
+  $("userInfo").textContent="مرحباً! "+user.email+
+   " — "+(currentRole==="driver"?"حساب سائق":"حساب راكب");
+
+  $("rides").classList.remove("hidden");
+
+  if(currentRole==="rider"){
+   $("booking").classList.remove("hidden");
+   $("ridesTitle").textContent="رحلاتي";
+   $("ridesSub").textContent="طلباتك وحالتها";
+   listenRiderRides();
+  }else{
+   $("booking").classList.add("hidden");
+   $("ridesTitle").textContent="طلبات الركاب";
+   $("ridesSub").textContent="الرحلات المتاحة للسائقين";
+   listenDriverRides();
+  }
+ }catch(e){
+  message("خطأ في قراءة الحساب: "+e.message);
  }
 });
 
-showRequests();
+$("rideForm").onsubmit=async e=>{
+ e.preventDefault();
+
+ if(!currentUser||currentRole!=="rider")return;
+
+ const start=$("start").value.trim();
+ const destination=$("destination").value.trim();
+ const price=Number($("price").value);
+
+ if(!start||!destination||price<=0){
+  $("bookingMessage").textContent="تأكد من جميع المعلومات.";
+  return;
+ }
+
+ try{
+  await addDoc(collection(db,"rides"),{
+   riderId:currentUser.uid,
+   riderEmail:currentUser.email,
+   start:start,
+   destination:destination,
+   price:price,
+   status:"open",
+   assignedDriver:null,
+   createdAt:serverTimestamp()
+  });
+
+  $("rideForm").reset();
+  $("bookingMessage").textContent="تم إرسال طلب الرحلة بنجاح!";
+ }catch(e){
+  $("bookingMessage").textContent="خطأ: "+e.message;
+ }
+};
+
+function listenRiderRides(){
+ const q=query(
+  collection(db,"rides"),
+  where("riderId","==",currentUser.uid)
+ );
+
+ unsubscribeRides=onSnapshot(q,snapshot=>{
+  renderRides(snapshot.docs,false);
+ },e=>{
+  $("rideList").textContent="خطأ في تحميل الرحلات: "+e.message;
+ });
+}
+
+function listenDriverRides(){
+ const q=query(
+  collection(db,"rides"),
+  where("status","==","open")
+ );
+
+ unsubscribeRides=onSnapshot(q,snapshot=>{
+  renderRides(snapshot.docs,true);
+ },e=>{
+  $("rideList").textContent="خطأ في تحميل الرحلات: "+e.message;
+ });
+}
+
+function renderRides(docs,isDriver){
+ const list=$("rideList");
+ list.innerHTML="";
+
+ if(docs.length===0){
+  list.textContent="لا توجد رحلات حالياً.";
+  return;
+ }
+
+ docs.forEach(item=>{
+  const r=item.data();
+  const div=document.createElement("div");
+  div.className="ride";
+
+  const info=document.createElement("p");
+  info.textContent=
+   "الانطلاق: "+r.start+
+   " | الوجهة: "+r.destination+
+   " | الثمن: "+r.price+" درهم";
+
+  div.appendChild(info);
+
+  const status=document.createElement("span");
+  status.className="status";
+  status.textContent=
+   r.status==="open"?"في انتظار السائق":
+   r.status==="accepted"?"تم قبول الرحلة":"مكتملة";
+  div.appendChild(status);
+
+  if(isDriver&&r.status==="open"){
+   const btn=document.createElement("button");
+   btn.className="btn";
+   btn.textContent="قبول الرحلة";
+
+   btn.onclick=async()=>{
+    btn.disabled=true;
+    try{
+     await updateDoc(doc(db,"rides",item.id),{
+      status:"accepted",
+      assignedDriver:currentUser.uid
+     });
+     btn.textContent="تم قبول الرحلة";
+    }catch(e){
+     btn.disabled=false;
+     alert("تعذر قبول الرحلة: "+e.message);
+    }
+   };
+
+   div.appendChild(btn);
+  }
+
+  list.appendChild(div);
+ });
+}
 </script>
 </body>
 </html>
-
